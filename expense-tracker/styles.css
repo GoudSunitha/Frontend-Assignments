@@ -1,0 +1,73 @@
+
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+.navbar-brand {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+h2 {
+    color: #212529;
+    font-weight: bold;
+}
+
+h4 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.summary-card {
+    background-color: white;
+    border: none;
+    border-left: 5px solid #0d6efd;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    min-height: 120px;
+}
+
+.summary-card h5 {
+    color: #666;
+}
+
+.summary-card h3 {
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+form label {
+    font-weight: 600;
+}
+
+form input,
+form select {
+    padding: 10px;
+}
+
+button {
+    margin-right: 5px;
+}
+
+table {
+    background-color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}
+
+#monthlySummary p {
+    padding: 10px;
+    margin-bottom: 8px;
+    background-color: #eef3ff;
+    border-radius: 5px;
+}
